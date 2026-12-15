@@ -80,4 +80,3 @@ echo " Username       : $USERNAME"
 echo " Webmail        : https://$HOSTNAME/roundcube"
 echo " IMAP / SMTP    : $HOSTNAME (IMAP: 993 SSL / SMTP: 587 STARTTLS)"
 echo "=================================================================="
-```[cite: 1]
